@@ -12,7 +12,7 @@
     ${\textsf{\color{#ffbaaa} drink }}$
 
    <p>
-   <a href="https://batbloser.atabook.org">a</a>${\textsf{\color{#b5e2f7}ta}}$ 
+   <a href="https://batbloser.atabook.org">a</a>${\text{\color{#b5e2f7}ta}}$ 
    <a href="https://batbloser.straw.page">s</a>traw 
      
 ![gaaay](https://files.catbox.moe/k2gz1b.png)
