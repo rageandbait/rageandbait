@@ -14,5 +14,6 @@ ${\textsf{\color{#ffbaaa} drink }}$
    <p>
 <a href="https://batbloser.atabook.org">a</a>${\text{\color{#bffffff}ta}}$
 ⠀<a href="https://batbloser.straw.page">s</a>${\text{\color{#b5e2f7}traw}}$ 
+⠀<a href="https://pronouns.cc/@geno">p</a>${\text{\color{#5f9cc8}rns}}$ 
      
 ![gaaay](https://files.catbox.moe/k2gz1b.png)
